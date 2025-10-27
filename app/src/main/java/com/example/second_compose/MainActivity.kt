@@ -54,7 +54,7 @@ fun App(){
             }
         }
         else{
-            QuoteDetail()
+            DataManager.currentQuote?.let { QuoteDetail(quote = it) }
         }
 
     }
